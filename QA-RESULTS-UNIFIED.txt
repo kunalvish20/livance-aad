@@ -1,0 +1,30 @@
+Livance unified chrome + ENV preflight — verification performed 2026-12-17
+
+PASS — 24 pre-rendered SEO routes + 404 share header/footer classes and links.
+PASS — Customer iframe no longer suppresses footer on admin route.
+PASS — React CRM header/footer use the same design classes and menu source.
+PASS — Admin, member, guest header CTA label variants retained.
+PASS — Inline JavaScript syntax: 4 populated script blocks (9 total) in reference HTML.
+PASS — Existing guest-checkout null-user regression test.
+PASS — Razorpay host frontend lifecycle source test.
+PASS — Existing HTML-reference hero, dropdown and marquee static tests.
+PASS — Isolated Chromium CSS layout at 1690x900: 1280px header, 205px left margin, dropdown visible, 4 footer columns, no horizontal overflow.
+PASS — Isolated Chromium CSS layout at 390x844: 362px header, mobile hamburger visible, 4 footer columns in source, no horizontal overflow.
+PASS — Read-only config preflight detects duplicate keys, malformed SMTP_USER, missing webhook, placeholder credentials. No secret values logged.
+PASS — All populated inline JavaScript blocks node --check.
+PASS — 24-page static generator built successfully (missing legal pages reported as warnings).
+
+NOT RUN — Full npm ci / Vite production build: dependency registry operation timed out; express missing prevents API runtime tests.
+NOT RUN — Live Supabase reads/writes, SQL migration execution or RLS against deployed project.
+NOT RUN — Real Razorpay test/live payment capture or webhook delivery.
+NOT RUN — Real Gmail SMTP acceptance/inbox delivery or invoice receipt chain.
+NOT RUN — Full browser navigation of running Vite/Express app: local HTTP navigation was blocked by browser sandbox policy.
+
+LAUNCH BLOCKERS
+- The live keys shared in chat must be rotated/revoked, and fresh credentials stored server-side.
+- sql/015_guest_checkout.sql must be applied/verified on target project (after checking migration history).
+- Razorpay captured-payment webhook secret/endpoint must be active.
+- Approved Privacy Policy, Terms and Refund Policy HTML are missing from the source.
+- SMTP_USER must be a mailbox; FROM must match a configured sender; SMTP password must be a fresh app password.
+- Full production build and real integration test must pass before accepting payments.
+- Do not use CHECKOUT_AMOUNT_INR=1 with live checkout unless deliberately charging all customers ₹1.

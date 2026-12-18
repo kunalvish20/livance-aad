@@ -1,0 +1,9 @@
+{
+  "name": "Livance Coworking",
+  "url": "https://livance.co.in",
+  "sitemap": "https://livance.co.in/sitemap.xml",
+  "robots": "https://livance.co.in/robots.txt",
+  "llms": "https://livance.co.in/llms.txt",
+  "booking": "https://livance.co.in/book",
+  "contact": "https://livance.co.in/contact"
+}

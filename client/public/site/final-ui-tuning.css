@@ -1,0 +1,105 @@
+/* Livance final reference polish — shared between Mac/Windows through authored sRGB. */
+:root,html,body{color-scheme:only light}
+body.editorial-site{background:#fff;color:#18243b}
+/* Both SEO pages and login/CRM use the shared header and footer. */
+.lv-site-header .lv-menu{isolation:isolate}
+.lv-site-header .lv-menu .panel{top:calc(100% + 7px);min-width:360px;max-width:min(410px,calc(100vw - 36px));padding:16px 16px 18px;border-radius:17px;box-shadow:0 20px 48px rgba(20,33,61,.12);border-color:#e6e9ed;background:#fff;color:#14213d;gap:1px;z-index:250}
+.lv-site-header .lv-menu .panel>a{border-radius:10px;padding:12px 13px;font-size:15px;font-weight:700;gap:5px;line-height:1.28}
+.lv-site-header .lv-menu .panel>a>b{font-weight:700;line-height:1.35}
+.lv-site-header .lv-menu .panel>a>span{color:#626d80!important;font-size:13px;line-height:1.4}
+.lv-site-header .lv-menu .panel .lv-group-label{display:block;font:750 11px/1.5 Figtree,system-ui,sans-serif;letter-spacing:.16em;color:#8a91a0!important;padding:12px 13px 2px;margin-top:2px}
+.lv-site-header .lv-menu .panel .lv-all-locations{border-top:1px solid #e6e9ed;border-radius:0;padding-top:18px;margin-top:12px}
+.lv-site-header .lv-menu .panel .lv-all-locations:hover{border-radius:9px}
+.lv-site-header .lv-menu .menu-title,.lv-site-header .lv-menu .drop-toggle{transition:background .18s ease,color .18s ease}
+.lv-site-header .lv-menu:hover,.lv-site-header .lv-menu:focus-within,.lv-site-header .lv-menu.open,.lv-site-header .lv-menu[open]{background:#f7f8fa;border-radius:12px}
+.lv-site-header .lv-menu:hover .drop-toggle:after,.lv-site-header .lv-menu.open .drop-toggle:after{transform:rotate(225deg);top:18px}
+.lv-site-header .lv-menu .panel>a:focus-visible{outline:2px solid #d9692a;outline-offset:2px}
+/* Screenshot-faithful: one wide reception hero, raised four-tab finder. */
+main.reference-home{background:#fff!important;color-scheme:only light;--bg:#fff;--alt:#f6f8fc;--surface:#fff;--surface-2:#eff2f8;--line:#e5e9f1;--line-2:#d5dbe7;--ink:#14213d;--muted:#5e6782;--soft:#98a1b6;--orange:#d9692a;--orange-ink:#b4531d;--orange-tint:#fbf0e8;--header-bg:#fff;--field-bg:#fff;--footer-bg:#14213d}
+main.reference-home .hero2>.wrap{max-width:1380px;padding:27px clamp(14px,2vw,24px) 0}
+main.reference-home .hero-media{min-height:clamp(540px,43vw,660px);border-radius:26px;align-items:center;overflow:hidden;background:#14213d}
+main.reference-home .hero-media>img{object-position:50% 50%;filter:none;display:block}
+main.reference-home .hero-media::after{background:linear-gradient(90deg,rgba(9,13,24,.81) 0%,rgba(9,13,24,.57) 37%,rgba(9,13,24,.12) 69%,transparent 100%),linear-gradient(0deg,rgba(9,13,24,.36),transparent 54%)}
+main.reference-home .hero-copy{padding:clamp(38px,5vw,64px) clamp(32px,5vw,68px) 130px;max-width:840px;gap:21px;align-self:center}
+main.reference-home .hero-copy h1{font:750 clamp(42px,4.25vw,66px)/1.08 Figtree,system-ui,sans-serif;letter-spacing:-.038em;color:#fff;text-wrap:balance;max-width:19ch}
+main.reference-home .hero-copy p{font:450 clamp(16px,1.3vw,20px)/1.66 Figtree,system-ui,sans-serif;max-width:55ch;color:#f5f6f9}
+main.reference-home .hero-copy .eyebrow{font:750 12px/1.4 Figtree,system-ui,sans-serif;letter-spacing:.16em;color:#ffb68b}
+main.reference-home .hero2 .finder{width:calc(100% - clamp(32px,5.8vw,96px));margin:-82px auto 0;position:relative;border-radius:22px;box-shadow:0 16px 44px rgba(24,38,62,.13);background:#fff}
+main.reference-home .hero2 .finder-tabs{min-height:66px;align-items:stretch}
+main.reference-home .hero2 .finder-tabs button{font:650 15px/1.35 Figtree,system-ui,sans-serif;padding:19px 18px}
+main.reference-home .hero2 .finder-tabs button[aria-selected=true]{color:#14213d;border-bottom-color:#d9692a}
+main.reference-home .hero2 .finder form{gap:16px;padding:24px 26px 18px}
+main.reference-home .hero2 .finder form .btn-primary{min-height:54px;border-radius:999px;background:#d9692a;color:white;font-weight:700}
+/* FAQ column centered like the supplied fifth reference, not pushed to page edge. */
+main.reference-home .lv-faq-centered>.wrap{max-width:880px;margin-inline:auto;padding-block:22px}
+main.reference-home .lv-faq-centered .sec-head{text-align:center;justify-content:center;margin-bottom:34px}
+main.reference-home .lv-faq-centered h2{font:750 clamp(30px,3.2vw,44px)/1.18 Figtree,system-ui,sans-serif;letter-spacing:-.035em}
+main.reference-home .lv-faq-centered .faq{max-width:100%;display:grid;gap:12px}
+main.reference-home .lv-faq-centered .faq details{border:1px solid #e8e9ed;border-radius:16px;background:#fff;overflow:hidden;padding:0}
+main.reference-home .lv-faq-centered .faq summary{min-height:78px;padding:23px 26px;font:650 16px/1.45 Figtree,system-ui,sans-serif;color:#151d2b}
+main.reference-home .lv-faq-centered .faq details>div{padding:0 26px 22px;line-height:1.65;color:#596579}
+/* Client names provided in reference screenshot; no substituted or invented brands. */
+main.reference-home .lv-trust-section{padding:56px 0 54px;background:#fff;overflow:hidden}
+main.reference-home .lv-trust-section>.wrap{text-align:center;margin-bottom:20px}
+main.reference-home .lv-trust-section .eyebrow{letter-spacing:.16em;color:#a95822}
+main.reference-home .lv-trust-window{overflow:hidden;position:relative;max-width:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+main.reference-home .lv-trust-track{width:max-content;display:flex;align-items:center;animation:lv-trust-scroll 26s linear infinite;will-change:transform}
+main.reference-home .lv-trust-window:hover .lv-trust-track,main.reference-home .lv-trust-window:focus-within .lv-trust-track{animation-play-state:paused}
+main.reference-home .lv-trust-set{display:flex;align-items:center;flex:none;gap:clamp(38px,5.5vw,94px);padding:8px clamp(19px,2.75vw,47px)}
+main.reference-home .lv-trust-name{white-space:nowrap;color:#61656e;font:750 clamp(17px,1.8vw,24px)/1.2 Figtree,system-ui,sans-serif;letter-spacing:-.035em}
+@keyframes lv-trust-scroll{to{transform:translateX(-50%)}}
+@media(max-width:760px){main.reference-home .hero2>.wrap{padding:15px 12px 0}main.reference-home .hero-media{border-radius:18px;min-height:620px}main.reference-home .hero-media::after{background:linear-gradient(180deg,rgba(9,13,24,.69),rgba(9,13,24,.55) 65%,rgba(9,13,24,.22))}main.reference-home .hero-copy{padding:55px 26px 105px;max-width:100%;gap:16px;align-self:center}main.reference-home .hero-copy h1{font-size:clamp(34px,8vw,49px);max-width:15ch}main.reference-home .hero-copy p{font-size:16px;max-width:40ch}main.reference-home .hero2 .finder{width:calc(100% - 18px);margin:-40px auto 0}main.reference-home .hero2 .finder-tabs button{font-size:13px;padding:16px 15px}main.reference-home .hero2 .finder form{padding:18px 16px}main.reference-home .lv-faq-centered .faq summary{padding:17px 18px;min-height:66px}main.reference-home .lv-trust-section{padding-block:40px}main.reference-home .lv-trust-set{gap:42px;padding-inline:21px}}
+@media(prefers-reduced-motion:reduce){main.reference-home .lv-trust-track{animation:none;flex-wrap:wrap;width:100%;justify-content:center}main.reference-home .lv-trust-set[aria-hidden=true]{display:none}main.reference-home .lv-trust-window{-webkit-mask-image:none;mask-image:none}}
+/* Final interaction refinements after desktop/mobile visual QA. */
+.lv-site-header .lv-menu .panel>a{display:flex!important;flex-direction:column!important;align-items:flex-start!important;grid-template-columns:1fr!important;gap:4px!important}
+.lv-site-header .lv-menu .panel>a b,.lv-site-header .lv-menu .panel>a span{display:block;width:100%;min-width:0}
+.lv-site-header .lv-menu .panel .lv-group-label{align-self:stretch}
+main.reference-home .hero-copy h1{max-width:740px;text-wrap:balance}
+@media(max-width:1100px){
+ .lv-site-header{overflow:visible!important}
+ .lv-site-header .lv-burger{display:grid!important}
+ .lv-site-header .lv-mobile-nav{position:absolute!important;top:100%;left:0;right:0;width:100%;background:#fff!important;color:#14213d!important;z-index:1000;box-shadow:0 18px 32px rgba(20,33,61,.15);border-top:1px solid #e6e9ef;max-height:calc(100dvh - 72px);overflow-y:auto}
+ .lv-site-header .lv-mobile-nav[hidden]{display:none!important}
+ .lv-site-header .lv-mobile-nav>.wrap{display:grid!important;background:#fff!important}
+ .lv-site-header .lv-mobile-nav a,.lv-site-header .lv-mobile-nav summary{color:#14213d!important;background:#fff!important;position:relative;z-index:2}
+ .lv-site-header .lv-mobile-nav .mobile-book{background:#d9692a!important;color:#fff!important}
+}
+@media(max-width:760px){main.reference-home .hero-copy h1{max-width:16ch}}
+/* Center desktop hero/header to the same 1280px screenshot canvas. */
+@media(min-width:1101px){
+ .editorial-site main.reference-home .hero2>.wrap{width:min(calc(100% - 36px),1280px)!important;max-width:1280px!important;margin-inline:auto!important;padding:26px 0 0!important}
+ .editorial-site .lv-site-header>.lv-header-wrap{width:min(calc(100% - 36px),1280px)!important;max-width:1280px!important;margin-inline:auto!important}
+ .lv-site-header .lv-menu .panel{width:min(400px,calc(100vw - 36px))!important;min-width:min(400px,calc(100vw - 36px))!important;max-width:min(400px,calc(100vw - 36px))!important}
+}
+
+/* One consistent public/admin/member/login chrome width and color system.
+   Screenshot at 1690px: 1280px content leaves ~205px on either side.
+   iFrame, SEO prerender and React shell all load this file after unified-chrome.css. */
+:root, html, body { color-scheme: only light; }
+.lv-site-header>.lv-header-wrap,
+body.editorial-site .lv-site-header>.lv-header-wrap,
+.editorial-site .lv-site-header>.lv-header-wrap {
+  width:min(calc(100% - 36px),1280px)!important;
+  max-width:1280px!important;
+  margin-inline:auto!important;
+}
+.lv-site-footer>.wrap,
+body.editorial-site .lv-site-footer>.wrap {
+  width:min(calc(100% - 36px),1280px)!important;
+  max-width:1280px!important;
+  margin-inline:auto!important;
+}
+.lv-site-header .lv-mobile-nav>.wrap { max-width:1280px!important; }
+.lv-site-header .lv-menu .panel { isolation:isolate; }
+.lv-site-header .lv-nav { min-width:0; }
+.lv-site-header .lv-actions { flex-shrink:0; }
+.lv-site-footer { clear:both; position:relative; width:100%; }
+@media(max-width:1100px){
+ .lv-site-header>.lv-header-wrap,
+ body.editorial-site .lv-site-header>.lv-header-wrap {width:calc(100% - 32px)!important;}
+}
+@media(max-width:570px){
+ .lv-site-header>.lv-header-wrap,
+ body.editorial-site .lv-site-header>.lv-header-wrap,
+ .lv-site-footer>.wrap {width:calc(100% - 28px)!important;}
+}

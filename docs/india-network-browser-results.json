@@ -1,0 +1,64 @@
+[
+  {
+    "width": 320,
+    "lazy": true,
+    "overflow": false,
+    "mapWidth": 292,
+    "mapHeight": 284,
+    "active": true,
+    "particles": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "lazy": true,
+    "overflow": false,
+    "mapWidth": 354,
+    "mapHeight": 344,
+    "active": true,
+    "particles": true,
+    "rafFPS": 61,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "lazy": true,
+    "overflow": false,
+    "mapWidth": 382,
+    "mapHeight": 371,
+    "active": true,
+    "particles": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "lazy": true,
+    "overflow": false,
+    "mapWidth": 509,
+    "mapHeight": 495,
+    "active": true,
+    "particles": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "lazy": true,
+    "overflow": false,
+    "mapWidth": 715,
+    "mapHeight": 696,
+    "active": true,
+    "particles": true,
+    "rafFPS": 60,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "lazy": true,
+    "overflow": false,
+    "mapWidth": 785,
+    "mapHeight": 763,
+    "active": true,
+    "particles": true,
+    "errors": []
+  }
+]

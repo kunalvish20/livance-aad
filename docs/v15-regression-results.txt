@@ -1,0 +1,72 @@
+=== tests/india-network-check.mjs
+PASS: active homepage, geographic assets, 18 source cities + hub, curve implementation, static fallback.
+exit=0
+=== tests/razorpay-host-check.mjs
+PASS: top-level Razorpay SDK singleton, modal lock, failure, dismissal and success lifecycle.
+exit=0
+=== tests/refined-ui-check.mjs
+PASS: both service journeys, six steps, all public route assets, FAQ styling, enquiry field contracts and India network.
+exit=0
+=== tests/v10-check.mjs
+PASS: shared control stylesheet connected to all portal entry points, anchored picker spacing, mobile native fallback, accessible CRM labels.
+exit=0
+=== tests/v11-check.mjs
+PASS: editorial generator and 24 routes, original checkout presentation scope, live CRM presentation, admin-authorized lead endpoint.
+exit=0
+=== tests/v12-check.mjs
+PASS: fixed empty filter master options, legacy aliases, shared control source, additive schema, restored home hero and 24 SEO routes. No hosted SQL execution.
+exit=0
+=== tests/v6-check.mjs
+node:internal/modules/package_json_reader:256
+  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+        ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/livance-fix/Livance-Corporate-Refined/server/checkout.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v22.16.0
+exit=1
+=== tests/v7-check.mjs
+WARNING: privacyApproved is true but content/legal/privacy-policy.html is missing; rendering awaiting-approval placeholder (noindex) instead of failing the build.
+WARNING: termsApproved is true but content/legal/terms.html is missing; rendering awaiting-approval placeholder (noindex) instead of failing the build.
+WARNING: refundApproved is true but content/legal/refund-policy.html is missing; rendering awaiting-approval placeholder (noindex) instead of failing the build.
+PASS: document mapping, captured amount, refund representation, account-scoped query assertions, SDK warmup, BOM-free SQL, 24 branded pages. No live DB or payment was used.
+exit=0
+=== tests/v8-check.mjs
+PASS: env aliases, private-key detection, required fields, auth markup and script syntax, no unpaid booking fallback, BOM-free SQL.
+exit=0
+=== tests/v9-api-check.mjs
+node:internal/modules/package_json_reader:256
+  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+        ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/livance-fix/Livance-Corporate-Refined/server/index.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v22.16.0
+exit=1
+=== tests/v9-check.mjs
+[database] Availability: 42501
+[database] Catalogue: PGRST205
+PASS: stable IST dates, safe database error mapping, explicit access grants, member role, no embedded password, logged-out login isolation, disabled view transitions.
+exit=0

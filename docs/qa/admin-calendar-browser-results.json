@@ -1,0 +1,26 @@
+[
+  {
+    "viewport": "1440x900",
+    "above": true,
+    "fully_visible": true,
+    "selection": true,
+    "escape": true,
+    "errors": []
+  },
+  {
+    "viewport": "390x844",
+    "above": true,
+    "fully_visible": true,
+    "selection": true,
+    "escape": true,
+    "errors": []
+  },
+  {
+    "viewport": "1280x550",
+    "above": true,
+    "fully_visible": true,
+    "selection": true,
+    "escape": true,
+    "errors": []
+  }
+]

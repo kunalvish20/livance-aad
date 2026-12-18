@@ -1,0 +1,26 @@
+[
+  {
+    "viewport": "1440x900",
+    "calendar_above": true,
+    "fully_visible": true,
+    "date_change": true,
+    "escape_close": true,
+    "js_errors": []
+  },
+  {
+    "viewport": "390x844",
+    "calendar_above": true,
+    "fully_visible": true,
+    "date_change": true,
+    "escape_close": true,
+    "js_errors": []
+  },
+  {
+    "viewport": "1280x550",
+    "calendar_above": true,
+    "fully_visible": true,
+    "date_change": true,
+    "escape_close": true,
+    "js_errors": []
+  }
+]
